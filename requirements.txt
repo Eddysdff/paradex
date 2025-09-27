@@ -1,0 +1,32 @@
+# HTTP 请求和 WebSocket
+requests==2.31.0
+websocket-client==1.6.4
+aiohttp==3.9.1
+websockets==12.0
+
+# StarkNet 相关
+starknet-py==0.21.0
+
+# 数据处理
+pandas==2.1.4
+numpy==1.25.2
+
+# 环境变量管理
+python-dotenv==1.0.0
+
+# 异步支持
+asyncio-mqtt==0.16.1
+
+# 日志和时间
+colorlog==6.8.0
+python-dateutil==2.8.2
+
+# 数学计算
+decimal==1.70
+
+# 配置文件
+pyyaml==6.0.1
+```
+
+```
+
